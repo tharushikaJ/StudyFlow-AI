@@ -1,0 +1,1085 @@
+/* =====================================================
+   HOME PAGE
+   ===================================================== */
+
+.home {
+    position: relative;
+    min-height: 180vh;
+    height: auto;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+ /* =====================================================
+    ANIMATED PURPLE BACKGROUND
+    ===================================================== */
+
+.animated-background {
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* =====================================================
+   ALL PURPLE BLOBS
+   ===================================================== */
+
+.purple-blob {
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(75px);
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   BLOB 1 - TOP LEFT
+   ===================================================== */
+
+.blob-1 {
+    width: 430px;
+    height: 430px;
+
+    top: -120px;
+    left: -100px;
+
+    background:
+        rgba(126, 34, 206, 0.72);
+
+    animation:
+        purpleBlob1
+        7s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   BLOB 2 - TOP CENTER
+   ===================================================== */
+
+.blob-2 {
+    width: 350px;
+    height: 350px;
+
+    top: -80px;
+    left: 22%;
+
+    background:
+        rgba(168, 85, 247, 0.62);
+
+    animation:
+        purpleBlob2
+        8s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   BLOB 3 - TOP RIGHT
+   ===================================================== */
+
+.blob-3 {
+    width: 450px;
+    height: 450px;
+
+    top: 5%;
+    right: -160px;
+
+    background:
+        rgba(139, 92, 246, 0.68);
+
+    animation:
+        purpleBlob3
+        9s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   BLOB 4 - LEFT / MIDDLE
+   ===================================================== */
+
+.blob-4 {
+    width: 380px;
+    height: 380px;
+
+    top: 32%;
+    left: -180px;
+
+    background:
+        rgba(91, 33, 182, 0.65);
+
+    animation:
+        purpleBlob4
+        8s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   BLOB 5 - LOWER AREA
+   ===================================================== */
+
+.blob-5 {
+    width: 480px;
+    height: 480px;
+
+    top: 60%;
+    left: 25%;
+
+    background:
+        rgba(109, 40, 217, 0.62);
+
+    animation:
+        purpleBlob5
+        10s
+        ease-in-out
+        infinite;
+}
+ /* =====================================================
+    BLOB 6 - BOTTOM LEFT
+    ===================================================== */
+
+.blob-6 {
+    width: 420px;
+    height: 420px;
+
+    top: 82%;
+    left: -120px;
+
+    background:
+        rgba(126, 34, 206, 0.68);
+
+    animation:
+        purpleBlob6
+        8s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   BLOB 7 - BOTTOM RIGHT
+   ===================================================== */
+
+.blob-7 {
+    width: 450px;
+    height: 450px;
+
+    top: 78%;
+    right: -130px;
+
+    background:
+        rgba(139, 92, 246, 0.65);
+
+    animation:
+        purpleBlob7
+        9s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   BLOB 6 ANIMATION
+   ===================================================== */
+
+@keyframes purpleBlob6 {
+
+    0% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+    25% {
+        transform:
+            translate(220px, -120px)
+            scale(1.2);
+    }
+
+    50% {
+        transform:
+            translate(450px, 50px)
+            scale(0.85);
+    }
+
+    75% {
+        transform:
+            translate(250px, -220px)
+            scale(1.15);
+    }
+
+    100% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+}
+
+
+/* =====================================================
+   BLOB 7 ANIMATION
+   ===================================================== */
+
+@keyframes purpleBlob7 {
+
+    0% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+    25% {
+        transform:
+            translate(-250px, -180px)
+            scale(1.2);
+    }
+
+    50% {
+        transform:
+            translate(-500px, 40px)
+            scale(0.85);
+    }
+
+    75% {
+        transform:
+            translate(-300px, -250px)
+            scale(1.2);
+    }
+
+    100% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+}
+
+/* =====================================================
+   BLOB 1 ANIMATION
+   ===================================================== */
+
+@keyframes purpleBlob1 {
+
+    0% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+    25% {
+        transform:
+            translate(220px, 150px)
+            scale(1.2);
+    }
+
+    50% {
+        transform:
+            translate(450px, 20px)
+            scale(0.85);
+    }
+
+    75% {
+        transform:
+            translate(280px, 300px)
+            scale(1.2);
+    }
+
+    100% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+}
+
+
+/* =====================================================
+   BLOB 2 ANIMATION
+   ===================================================== */
+
+@keyframes purpleBlob2 {
+
+    0% {
+        transform:
+            translate(0, 0)
+            scale(1);
+    }
+
+    25% {
+        transform:
+            translate(-180px, 180px)
+            scale(1.25);
+    }
+
+    50% {
+        transform:
+            translate(250px, 300px)
+            scale(0.85);
+    }
+
+    75% {
+        transform:
+            translate(400px, -50px)
+            scale(1.15);
+    }
+
+    100% {
+        transform:
+            translate(0, 0)
+            scale(1);
+    }
+
+}
+
+
+/* =====================================================
+   BLOB 3 ANIMATION
+   ===================================================== */
+
+@keyframes purpleBlob3 {
+
+    0% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+    25% {
+        transform:
+            translate(-250px, 120px)
+            scale(1.2);
+    }
+
+    50% {
+        transform:
+            translate(-500px, 350px)
+            scale(0.85);
+    }
+
+    75% {
+        transform:
+            translate(-200px, 500px)
+            scale(1.25);
+    }
+
+    100% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+}
+
+
+/* =====================================================
+   BLOB 4 ANIMATION
+   ===================================================== */
+
+@keyframes purpleBlob4 {
+
+    0% {
+        transform:
+            translate(0, 0)
+            scale(0.85);
+    }
+
+    25% {
+        transform:
+            translate(250px, -150px)
+            scale(1.2);
+    }
+
+    50% {
+        transform:
+            translate(500px, 100px)
+            scale(0.9);
+    }
+
+    75% {
+        transform:
+            translate(300px, 300px)
+            scale(1.15);
+    }
+
+    100% {
+        transform:
+            translate(0, 0)
+            scale(0.85);
+    }
+
+}
+
+
+/* =====================================================
+   BLOB 5 ANIMATION
+   ===================================================== */
+
+@keyframes purpleBlob5 {
+
+    0% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+    25% {
+        transform:
+            translate(-250px, -200px)
+            scale(1.2);
+    }
+
+    50% {
+        transform:
+            translate(300px, -350px)
+            scale(0.85);
+    }
+
+    75% {
+        transform:
+            translate(500px, 100px)
+            scale(1.2);
+    }
+
+    100% {
+        transform:
+            translate(0, 0)
+            scale(0.9);
+    }
+
+}
+
+@keyframes purpleBlob3 {
+
+    0% {
+        transform: translate(0, 100px) scale(0.9);
+    }
+
+    25% {
+        transform: translate(-300px, -200px) scale(1.2);
+    }
+
+    50% {
+        transform: translate(300px, -300px) scale(0.85);
+    }
+
+    75% {
+        transform: translate(450px, 100px) scale(1.25);
+    }
+
+    100% {
+        transform: translate(0, 100px) scale(0.9);
+    }
+
+}
+
+
+/* =====================================================
+   HERO
+   ===================================================== */
+
+.hero {
+    height: 90vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px;
+
+    animation:
+        fadeUp
+        1s
+        ease;
+}
+
+
+.hero-content {
+    width: 800px;
+
+    text-align: center;
+
+    padding: 70px;
+
+    border-radius: 30px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    backdrop-filter: blur(22px);
+
+    background:
+        rgba(255, 255, 255, 0.28);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.45);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.12);
+
+    animation:
+        fadeUp 0.9s ease,
+        floatingCard 7s ease-in-out infinite;
+}
+
+
+/* Hero glass shine */
+
+.hero-content::before {
+    content: "";
+
+    position: absolute;
+
+    inset: -1px;
+
+    border-radius: inherit;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.7),
+            rgba(216, 180, 254, 0.25),
+            rgba(255, 255, 255, 0.4)
+        );
+
+    z-index: -1;
+}
+
+
+/* Hero glow */
+
+.hero-content::after {
+    content: "";
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    right: -120px;
+    top: -120px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.7),
+            transparent
+        );
+
+    filter: blur(40px);
+
+    animation:
+        glowMove
+        10s
+        ease-in-out
+        infinite;
+}
+
+
+/* =====================================================
+   HERO TEXT
+   ===================================================== */
+
+.hero h1 {
+    font-size: 70px;
+
+    color: #111827;
+
+    margin-bottom: 20px;
+}
+
+
+.hero p {
+    font-size: 28px;
+
+    color: #374151;
+
+    line-height: 1.8;
+
+    margin-bottom: 40px;
+}
+
+
+/* =====================================================
+   HERO BUTTONS
+   ===================================================== */
+
+.hero-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 90px;
+}
+
+
+.hero-buttons a {
+    text-decoration: none;
+}
+
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 32px;
+
+    border-radius: 14px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.primary-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #8b5cf6,
+            #7c3aed
+        );
+
+    color: white;
+
+    border: none;
+}
+
+
+.secondary-btn {
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    color: white;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(10px);
+}
+
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 30px rgba(139, 92, 246, 0.35);
+}
+
+
+/* =====================================================
+   ABOUT / SERVICES / FEATURES
+   ===================================================== */
+
+.about,
+.services,
+.features {
+    padding: 100px 50px;
+
+    text-align: center;
+
+    animation:
+        fadeUp
+        1s
+        ease;
+}
+
+
+.about p {
+    max-width: 900px;
+
+    margin: 20px auto;
+
+    color: #374151;
+
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   MISSION
+   ===================================================== */
+
+.mission-container {
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: 40px auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 35px;
+}
+
+
+/* =====================================================
+   SERVICES / FEATURES GRID
+   ===================================================== */
+
+.service-grid,
+.feature-grid {
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: 40px auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 35px;
+}
+
+
+/* =====================================================
+   GLASS CARDS
+   ===================================================== */
+
+.glass-card {
+    padding: 30px;
+
+    background:
+        rgba(196, 181, 253, 0.35);
+
+    backdrop-filter:
+        blur(20px);
+
+    border:
+        1px solid rgba(167, 139, 250, 0.45);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 35px
+        rgba(139, 92, 246, 0.15);
+
+    transition:
+        0.3s;
+
+    animation:
+        floatCard
+        7s
+        ease-in-out
+        infinite;
+}
+
+
+/* Different floating timing */
+
+.glass-card:nth-child(2) {
+    animation-delay: -2s;
+}
+
+
+.glass-card:nth-child(3) {
+    animation-delay: -4s;
+}
+
+
+.glass-card:nth-child(4) {
+    animation-delay: -1s;
+}
+
+
+.glass-card:nth-child(5) {
+    animation-delay: -3s;
+}
+
+
+.glass-card:nth-child(6) {
+    animation-delay: -5s;
+}
+
+
+/* =====================================================
+   CARD HOVER
+   ===================================================== */
+
+.glass-card:hover {
+    transform:
+        translateY(-10px);
+
+    background:
+        rgba(161, 149, 211, 0.762);
+
+    box-shadow:
+        0 25px 50px
+        rgba(173, 141, 249, 0.3);
+}
+
+
+/* =====================================================
+   CARD SIZES
+   ===================================================== */
+
+.service-grid .glass-card,
+.feature-grid .glass-card {
+    min-height: 260px;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+}
+
+
+.mission-container .glass-card {
+    min-height: 240px;
+
+    padding: 35px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   CARD TEXT
+   ===================================================== */
+
+.glass-card h3 {
+    color: #111827;
+
+    margin-bottom: 18px;
+
+    line-height: 1.35;
+}
+
+
+.glass-card p {
+    color: #4b5563;
+
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   HOME TEXT COLORS
+   ===================================================== */
+
+.home h1,
+.home h2,
+.home h3 {
+    color: #111827;
+}
+
+
+.home p {
+    color: #374151;
+}
+
+
+.hero-content h1 {
+    color: #111827;
+}
+
+
+.hero-content p {
+    color: #374151;
+}
+
+
+.mission-container .glass-card h3 {
+    margin-bottom: 20px;
+}
+
+
+/* =====================================================
+   ANIMATIONS
+   ===================================================== */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+@keyframes floatCard {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-8px);
+    }
+
+}
+
+
+@keyframes floatingCard {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-8px);
+    }
+
+}
+
+
+@keyframes glowMove {
+
+    0% {
+        transform:
+            translate(0, 0);
+    }
+
+    50% {
+        transform:
+            translate(-40px, 30px);
+    }
+
+    100% {
+        transform:
+            translate(0, 0);
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 1000px) {
+
+    .service-grid,
+    .feature-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .mission-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 650px) {
+
+    .hero {
+        padding: 20px;
+
+        height: auto;
+
+        min-height: 90vh;
+    }
+
+
+    .hero-content {
+        width: 100%;
+
+        padding: 40px 25px;
+    }
+
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+
+    .hero p {
+        font-size: 20px;
+    }
+
+
+    .hero-buttons {
+        gap: 20px;
+    }
+
+
+    .about,
+    .services,
+    .features {
+        padding:
+            70px 20px;
+    }
+
+
+    .service-grid,
+    .feature-grid,
+    .mission-container {
+        grid-template-columns: 1fr;
+
+        width: 90%;
+
+        gap: 20px;
+    }
+
+
+    .purple-blob {
+        filter: blur(80px);
+    }
+
+
+    .blob-1 {
+        width: 350px;
+        height: 350px;
+    }
+
+
+    .blob-2 {
+        width: 400px;
+        height: 400px;
+    }
+
+
+    .blob-3 {
+        width: 300px;
+        height: 300px;
+    }
+
+}

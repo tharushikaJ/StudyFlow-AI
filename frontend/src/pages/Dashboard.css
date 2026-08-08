@@ -1,0 +1,520 @@
+/* =====================================================
+   DASHBOARD
+   ===================================================== */
+
+.main-content {
+  position: relative;
+  min-height: 100vh;
+}
+
+
+/* =====================================================
+   STRESS BUTTON WRAPPER
+   Positioned directly above ChatBot
+   ===================================================== */
+
+.stress-button-wrapper {
+
+  position: fixed;
+
+  top: 150px;
+
+  right: 25px;
+
+  z-index: 1000;
+
+}
+
+/* =====================================================
+   CIRCULAR STRESS BUTTON
+   ===================================================== */
+
+.stress-circle-button {
+
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 26px;
+
+  background:
+    rgba(90, 40, 140, 0.55);
+
+  backdrop-filter: blur(14px);
+
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.25);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+
+}
+
+
+/* =====================================================
+   HOVER
+   ===================================================== */
+
+.stress-circle-button:hover {
+
+  transform:
+    scale(1.12)
+    translateY(-3px);
+
+  background:
+    rgba(120, 60, 180, 0.75);
+
+  box-shadow:
+    0 10px 30px rgba(110, 50, 180, 0.45);
+
+}
+
+
+/* =====================================================
+   CLICK
+   ===================================================== */
+
+.stress-circle-button:active {
+
+  transform:
+    scale(0.95);
+
+}
+
+
+/* =====================================================
+   PULSING EFFECT
+   ===================================================== */
+
+.stress-circle-button::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  border:
+    1px solid rgba(150, 90, 220, 0.4);
+
+  animation:
+    stressPulse 2.5s infinite;
+
+  pointer-events: none;
+
+}
+
+
+@keyframes stressPulse {
+
+  0% {
+
+    transform: scale(1);
+
+    opacity: 0.7;
+
+  }
+
+  70% {
+
+    transform: scale(1.35);
+
+    opacity: 0;
+
+  }
+
+  100% {
+
+    transform: scale(1.35);
+
+    opacity: 0;
+
+  }
+
+}
+
+
+/* =====================================================
+   HOVER TOOLTIP
+   ===================================================== */
+
+.stress-tooltip {
+
+  position: absolute;
+
+  right: 72px;
+
+  top: 50%;
+
+  transform:
+    translateY(-50%)
+    translateX(10px);
+
+  width: 170px;
+
+  padding: 10px 14px;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+
+  background:
+    rgba(25, 15, 40, 0.9);
+
+  backdrop-filter: blur(12px);
+
+  -webkit-backdrop-filter: blur(12px);
+
+  border:
+    1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.3);
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+
+  pointer-events: none;
+
+}
+
+
+/* Tooltip title */
+
+.stress-tooltip strong {
+
+  color: white;
+
+  font-size: 13px;
+
+}
+
+
+/* Tooltip subtitle */
+
+.stress-tooltip span {
+
+  color:
+    rgba(255, 255, 255, 0.7);
+
+  font-size: 11px;
+
+}
+
+
+/* =====================================================
+   SHOW TOOLTIP
+   ===================================================== */
+
+.stress-button-wrapper:hover .stress-tooltip {
+
+  opacity: 1;
+
+  visibility: visible;
+
+  transform:
+    translateY(-50%)
+    translateX(0);
+
+}
+
+
+/* =====================================================
+   STRESS MODAL OVERLAY
+   ===================================================== */
+
+.stress-modal-overlay {
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 2000;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 30px;
+
+  background:
+    rgba(0, 0, 0, 0.65);
+
+  backdrop-filter: blur(8px);
+
+  -webkit-backdrop-filter: blur(8px);
+
+}
+
+
+/* =====================================================
+   STRESS MODAL
+   ===================================================== */
+
+.stress-modal {
+
+  width: min(1100px, 95vw);
+
+  height: min(850px, 90vh);
+
+  display: flex;
+
+  flex-direction: column;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.4);
+
+  animation:
+    stressModalOpen 0.25s ease;
+
+}
+
+
+@keyframes stressModalOpen {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      scale(0.94)
+      translateY(15px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      scale(1)
+      translateY(0);
+
+  }
+
+}
+
+
+/* =====================================================
+   MODAL HEADER
+   ===================================================== */
+
+.stress-modal-header {
+
+  min-height: 75px;
+
+  padding: 15px 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  background: #ffffff;
+
+  border-bottom:
+    1px solid #e5e5e5;
+
+}
+
+
+.stress-modal-header h2 {
+
+  margin: 0;
+
+  font-size: 20px;
+
+  color: #222;
+
+}
+
+
+.stress-modal-header p {
+
+  margin: 4px 0 0;
+
+  font-size: 13px;
+
+  color: #777;
+
+}
+
+
+/* =====================================================
+   CLOSE BUTTON
+   ===================================================== */
+
+.stress-close-button {
+
+  width: 38px;
+
+  height: 38px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 18px;
+
+  color: #555;
+
+  background: #f1f1f1;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+
+}
+
+
+.stress-close-button:hover {
+
+  background: #e4e4e4;
+
+  transform: rotate(90deg);
+
+}
+
+
+/* =====================================================
+   STREAMLIT
+   ===================================================== */
+
+.stress-iframe-container {
+
+  flex: 1;
+
+  width: 100%;
+
+  overflow: hidden;
+
+}
+
+
+.stress-iframe {
+
+  width: 100%;
+
+  height: 100%;
+
+  border: none;
+
+  display: block;
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+  .stress-button-wrapper {
+
+    top: 140px;
+
+    right: 15px;
+
+  }
+
+  .stress-circle-button {
+
+    width: 55px;
+
+    height: 55px;
+
+    font-size: 23px;
+
+  }
+
+
+  .stress-circle-button::after {
+
+    width: 55px;
+
+    height: 55px;
+
+  }
+
+
+  .stress-tooltip {
+
+    right: 67px;
+
+    width: 155px;
+
+  }
+
+
+  .stress-modal-overlay {
+
+    padding: 10px;
+
+  }
+
+
+  .stress-modal {
+
+    width: 100%;
+
+    height: 95vh;
+
+    border-radius: 14px;
+
+  }
+
+
+  .stress-modal-header h2 {
+
+    font-size: 16px;
+
+  }
+
+}

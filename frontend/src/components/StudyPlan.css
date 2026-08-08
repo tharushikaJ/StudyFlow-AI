@@ -1,0 +1,352 @@
+
+.ai-result pre{
+
+    white-space:pre-wrap;
+
+    word-wrap:break-word;
+
+    overflow-wrap:break-word;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    font-family:"Segoe UI",sans-serif;
+
+}
+.ai-result{
+
+    margin-top:25px;
+
+    padding:30px;
+
+    background:#faf7ff;
+
+    border-radius:20px;
+
+    border-left:8px solid #7c3aed;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+.ai-result h1{
+
+    color:#5b21b6;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+.ai-result h2{
+
+    color:#6d28d9;
+
+    margin-top:25px;
+
+    margin-bottom:15px;
+
+    text-transform:uppercase;
+
+    text-decoration:underline;
+
+}
+.ai-result h3{
+
+    color:#4c1d95;
+
+    margin-top:20px;
+
+    font-size:22px;
+
+}
+.ai-result p{
+
+    line-height:1.9;
+
+    font-size:17px;
+
+}
+.ai-result ul{
+
+    padding-left:30px;
+
+    margin-bottom:20px;
+
+}
+.ai-result li{
+
+    margin-bottom:10px;
+
+    font-size:17px;
+
+}
+.ai-result strong{
+
+    color:#5b21b6;
+
+}
+.ai-result em{
+
+    color:#7c3aed;
+
+}
+.ai-checklist {
+
+margin-top:30px;
+padding:20px;
+border-radius:15px;
+background:rgba(255,255,255,0.08);
+
+}
+
+
+.ai-checklist h2 {
+
+margin-bottom:20px;
+
+}
+
+
+
+.check-item {
+
+display:flex;
+align-items:center;
+gap:15px;
+
+margin-bottom:15px;
+
+font-size:18px;
+
+}
+
+
+
+.big-checkbox {
+
+width:24px;
+height:24px;
+
+cursor:pointer;
+
+}
+
+
+
+.completed-check {
+
+text-decoration:line-through;
+opacity:0.6;
+
+}
+.schedule-check-item {
+
+display:flex;
+align-items:center;
+
+gap:12px;
+
+margin:12px 0;
+
+font-size:17px;
+
+}
+
+
+.big-checkbox {
+
+width:22px;
+height:22px;
+
+cursor:pointer;
+
+}
+
+
+.completed-check {
+
+text-decoration:line-through;
+
+opacity:0.6;
+
+}
+.notification-popup{
+
+position:fixed;
+
+top:80px;
+
+right:30px;
+
+width:350px;
+
+background:white;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+z-index:1000;
+
+}
+
+
+
+.notification-popup h3{
+
+color:#6d28d9;
+
+}
+
+
+
+.notification-popup button{
+
+background:#7c3aed;
+
+color:white;
+
+border:none;
+
+padding:10px 20px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+
+
+.bell-button{
+
+margin-left:15px;
+
+font-size:24px;
+
+border:none;
+
+background:none;
+
+cursor:pointer;
+
+}
+
+
+
+.notification-history{
+
+position:absolute;
+
+right:20px;
+
+top:70px;
+
+width:350px;
+
+background:white;
+
+padding:20px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+z-index:999;
+
+}
+
+
+
+.notification-card{
+
+padding:15px;
+
+margin-bottom:15px;
+
+border-radius:15px;
+
+background:#faf7ff;
+
+}.task-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+
+
+.notification-button{
+
+background:#7c3aed;
+
+color:white;
+
+border:none;
+
+padding:12px 18px;
+
+border-radius:15px;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+
+
+.notification-button:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+.notification-history{
+
+margin-top:15px;
+
+margin-bottom:25px;
+
+padding:20px;
+
+background:#faf7ff;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+
+
+.notification-card{
+
+padding:15px;
+
+margin-bottom:15px;
+
+background:white;
+
+border-radius:15px;
+
+}
+
+
+
+.notification-card h4{
+
+color:#6d28d9;
+
+}

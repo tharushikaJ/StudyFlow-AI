@@ -1,0 +1,32 @@
+.nav-links a {
+
+    text-decoration: none;
+
+    color: black;
+
+    padding: 10px 22px;
+
+    border-radius: 12px;
+
+    background: rgba(255,255,255,0.4);
+
+    border: 1px solid rgba(139,92,246,0.3);
+
+    transition: 0.3s;
+
+    font-weight: 500;
+
+}
+
+
+.nav-links a:hover {
+
+    background: #8b5cf6;
+
+    color: white;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(139,92,246,0.3);
+
+}
